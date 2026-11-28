@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-    "symbol": "Artcoin",
-    "opened": "2026-11-28 15:58:02",
-    "opened_ts": 1795881482.8790896,
-    "signal_price": 0.0001769,
-    "entry_eff": 0.00018013012586438754,
-    "units": 22039.622639185007,
-    "size": 4.0,
-    "liq_entry": 30814.88,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
     "14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
@@ -34,20 +22,20 @@
     "5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump",
     "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump"
   ],
-  "scans": 30477,
+  "scans": 30478,
   "skipped": {
     "variazione_h1_fuori_range": 49809,
-    "volume_basso": 249888,
-    "momentum_m5": 82791,
-    "eta_fuori_range": 134165,
+    "volume_basso": 249894,
+    "momentum_m5": 82794,
+    "eta_fuori_range": 134171,
     "pressione_vendita": 8121,
-    "liquidita_bassa": 717404,
+    "liquidita_bassa": 717435,
     "rugcheck_danger": 1172,
     "gia_scambiato_di_recente": 20692,
     "variazioni_mancanti": 650,
     "eta_sconosciuta": 2782,
     "rugcheck_non_verificato": 645
   },
-  "balance": -385.00593057258004,
+  "balance": -386.0912165926675,
   "reset_id": "2026-10-25-saldo-5"
 }
