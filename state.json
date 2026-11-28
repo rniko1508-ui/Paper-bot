@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump",
-    "symbol": "GROKSIE",
-    "opened": "2026-11-28 15:15:55",
-    "opened_ts": 1795878955.2317524,
-    "signal_price": 5.382e-05,
-    "entry_eff": 5.4816701350161126e-05,
-    "units": 72423.18312151286,
-    "size": 4.0,
-    "liq_entry": 15409.42,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
     "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
@@ -34,20 +22,20 @@
     "q9VM1LRTCB7P7TNLRKyZJUPtdoH3e9FRuVFyY9Xpump",
     "5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump"
   ],
-  "scans": 30447,
+  "scans": 30448,
   "skipped": {
-    "variazione_h1_fuori_range": 49772,
-    "volume_basso": 249694,
-    "momentum_m5": 82736,
-    "eta_fuori_range": 134016,
+    "variazione_h1_fuori_range": 49773,
+    "volume_basso": 249702,
+    "momentum_m5": 82740,
+    "eta_fuori_range": 134020,
     "pressione_vendita": 8108,
-    "liquidita_bassa": 716515,
+    "liquidita_bassa": 716542,
     "rugcheck_danger": 1172,
     "gia_scambiato_di_recente": 20688,
     "variazioni_mancanti": 650,
     "eta_sconosciuta": 2782,
     "rugcheck_non_verificato": 645
   },
-  "balance": -384.31966116227096,
+  "balance": -385.00593057258004,
   "reset_id": "2026-10-25-saldo-5"
 }
