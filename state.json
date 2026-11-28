@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
-    "symbol": "TIMMY",
-    "opened": "2026-11-28 16:37:55",
-    "opened_ts": 1795883875.528256,
-    "signal_price": 8.919e-05,
-    "entry_eff": 9.08293200766828e-05,
-    "units": 43708.353168870155,
-    "size": 4.0,
-    "liq_entry": 21047.74,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
     "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump",
@@ -34,20 +22,20 @@
     "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
     "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump"
   ],
-  "scans": 30497,
+  "scans": 30498,
   "skipped": {
     "variazione_h1_fuori_range": 49821,
-    "volume_basso": 250008,
-    "momentum_m5": 82836,
-    "eta_fuori_range": 134267,
+    "volume_basso": 250014,
+    "momentum_m5": 82838,
+    "eta_fuori_range": 134272,
     "pressione_vendita": 8121,
-    "liquidita_bassa": 717989,
+    "liquidita_bassa": 718018,
     "rugcheck_danger": 1172,
-    "gia_scambiato_di_recente": 20707,
+    "gia_scambiato_di_recente": 20709,
     "variazioni_mancanti": 650,
     "eta_sconosciuta": 2782,
     "rugcheck_non_verificato": 645
   },
-  "balance": -386.89548839691867,
+  "balance": -387.69842203793223,
   "reset_id": "2026-10-25-saldo-5"
 }
