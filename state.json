@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
-    "symbol": "BITGOIN",
-    "opened": "2026-11-28 20:00:27",
-    "opened_ts": 1795896027.1387818,
-    "signal_price": 8384.78,
-    "entry_eff": 8537.934324946256,
-    "units": 0.0004649836657094443,
-    "size": 4.0,
-    "liq_entry": 30103.08,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
     "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
@@ -34,20 +22,20 @@
     "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
     "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ"
   ],
-  "scans": 30654,
+  "scans": 30655,
   "skipped": {
-    "variazione_h1_fuori_range": 49980,
-    "volume_basso": 251085,
-    "momentum_m5": 83124,
-    "eta_fuori_range": 134932,
+    "variazione_h1_fuori_range": 49982,
+    "volume_basso": 251091,
+    "momentum_m5": 83126,
+    "eta_fuori_range": 134937,
     "pressione_vendita": 8177,
-    "liquidita_bassa": 722456,
+    "liquidita_bassa": 722486,
     "rugcheck_danger": 1172,
     "gia_scambiato_di_recente": 20759,
     "variazioni_mancanti": 650,
     "eta_sconosciuta": 2782,
     "rugcheck_non_verificato": 645
   },
-  "balance": -394.07177040418964,
+  "balance": -394.6438288687529,
   "reset_id": "2026-10-25-saldo-5"
 }
