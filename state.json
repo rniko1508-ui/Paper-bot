@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump",
-    "symbol": "PUMPMAN",
-    "opened": "2026-11-29 07:36:31",
-    "opened_ts": 1795937791.9140189,
-    "signal_price": 5.987e-05,
-    "entry_eff": 6.097129743950111e-05,
-    "units": 65112.60489313419,
-    "size": 4.0,
-    "liq_entry": 20262.77,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
     "FvNopjpk7upJ4GghufMrJJ7W8aaH2tdoEozDZtUbiYKD",
@@ -34,20 +22,20 @@
     "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
     "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump"
   ],
-  "scans": 31254,
+  "scans": 31255,
   "skipped": {
     "variazione_h1_fuori_range": 50994,
-    "volume_basso": 257411,
-    "momentum_m5": 84722,
-    "eta_fuori_range": 137043,
+    "volume_basso": 257419,
+    "momentum_m5": 84725,
+    "eta_fuori_range": 137047,
     "pressione_vendita": 8238,
-    "liquidita_bassa": 737595,
+    "liquidita_bassa": 737614,
     "rugcheck_danger": 1173,
-    "gia_scambiato_di_recente": 21156,
+    "gia_scambiato_di_recente": 21157,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 2782,
-    "rugcheck_non_verificato": 753
+    "rugcheck_non_verificato": 754
   },
-  "balance": -400.58893388671805,
+  "balance": -400.1786849538383,
   "reset_id": "2026-10-25-saldo-5"
 }
