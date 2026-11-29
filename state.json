@@ -22,19 +22,19 @@
     "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
     "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump"
   ],
-  "scans": 31255,
+  "scans": 31284,
   "skipped": {
-    "variazione_h1_fuori_range": 50994,
-    "volume_basso": 257419,
-    "momentum_m5": 84725,
-    "eta_fuori_range": 137047,
-    "pressione_vendita": 8238,
-    "liquidita_bassa": 737614,
+    "variazione_h1_fuori_range": 51014,
+    "volume_basso": 257652,
+    "momentum_m5": 84792,
+    "eta_fuori_range": 137174,
+    "pressione_vendita": 8240,
+    "liquidita_bassa": 738184,
     "rugcheck_danger": 1173,
-    "gia_scambiato_di_recente": 21157,
+    "gia_scambiato_di_recente": 21178,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 2782,
-    "rugcheck_non_verificato": 754
+    "rugcheck_non_verificato": 770
   },
   "balance": -400.1786849538383,
   "reset_id": "2026-10-25-saldo-5"
