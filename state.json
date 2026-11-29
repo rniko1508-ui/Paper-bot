@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
-    "symbol": "GROKTIMUS",
-    "opened": "2026-11-29 19:37:25",
-    "opened_ts": 1795981045.0801718,
-    "signal_price": 0.0001204,
-    "entry_eff": 0.0001225978504046413,
-    "units": 32382.296972555272,
-    "size": 4.0,
-    "liq_entry": 31425.36,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j",
     "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
@@ -34,20 +22,20 @@
     "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
     "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump"
   ],
-  "scans": 31821,
+  "scans": 31822,
   "skipped": {
-    "variazione_h1_fuori_range": 51748,
-    "volume_basso": 261344,
-    "momentum_m5": 86005,
-    "eta_fuori_range": 138879,
+    "variazione_h1_fuori_range": 51749,
+    "volume_basso": 261348,
+    "momentum_m5": 86008,
+    "eta_fuori_range": 138882,
     "pressione_vendita": 8399,
-    "liquidita_bassa": 751233,
+    "liquidita_bassa": 751258,
     "rugcheck_danger": 1177,
     "gia_scambiato_di_recente": 21451,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 2912,
     "rugcheck_non_verificato": 827
   },
-  "balance": -399.43513985545144,
+  "balance": -400.43844590394724,
   "reset_id": "2026-10-25-saldo-5"
 }
