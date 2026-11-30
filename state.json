@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
-    "symbol": "ILLAMA",
-    "opened": "2026-11-30 23:16:42",
-    "opened_ts": 1796080602.719587,
-    "signal_price": 0.000393,
-    "entry_eff": 0.00040014494767270643,
-    "units": 9921.404788664762,
-    "size": 4.0,
-    "liq_entry": 44314.35,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump",
     "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
@@ -34,20 +22,20 @@
     "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
     "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump"
   ],
-  "scans": 33231,
+  "scans": 33232,
   "skipped": {
-    "variazione_h1_fuori_range": 52436,
-    "volume_basso": 267248,
-    "momentum_m5": 87259,
-    "eta_fuori_range": 143918,
+    "variazione_h1_fuori_range": 52437,
+    "volume_basso": 267255,
+    "momentum_m5": 87261,
+    "eta_fuori_range": 143923,
     "pressione_vendita": 8502,
-    "liquidita_bassa": 782428,
+    "liquidita_bassa": 782450,
     "rugcheck_danger": 1181,
-    "gia_scambiato_di_recente": 21613,
+    "gia_scambiato_di_recente": 21614,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 3154,
     "rugcheck_non_verificato": 1029
   },
-  "balance": -406.6300395105944,
+  "balance": -405.2635873847704,
   "reset_id": "2026-10-25-saldo-5"
 }
