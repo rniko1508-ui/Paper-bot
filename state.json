@@ -22,14 +22,14 @@
     "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
     "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump"
   ],
-  "scans": 33073,
+  "scans": 33075,
   "skipped": {
     "variazione_h1_fuori_range": 52361,
-    "volume_basso": 266629,
+    "volume_basso": 266635,
     "momentum_m5": 87118,
-    "eta_fuori_range": 143125,
+    "eta_fuori_range": 143129,
     "pressione_vendita": 8500,
-    "liquidita_bassa": 778681,
+    "liquidita_bassa": 778721,
     "rugcheck_danger": 1181,
     "gia_scambiato_di_recente": 21575,
     "variazioni_mancanti": 652,
