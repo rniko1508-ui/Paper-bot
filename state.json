@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
-    "symbol": "KRUSTY",
-    "opened": "2026-12-01 06:55:09",
-    "opened_ts": 1796108109.7648706,
-    "signal_price": 0.0002206,
-    "entry_eff": 0.00022461901778877936,
-    "units": 17674.371649746918,
-    "size": 4.0,
-    "liq_entry": 36600.6,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
     "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
@@ -34,20 +22,20 @@
     "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
     "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump"
   ],
-  "scans": 33559,
+  "scans": 33560,
   "skipped": {
-    "variazione_h1_fuori_range": 52766,
-    "volume_basso": 269868,
-    "momentum_m5": 87885,
-    "eta_fuori_range": 145214,
+    "variazione_h1_fuori_range": 52768,
+    "volume_basso": 269876,
+    "momentum_m5": 87888,
+    "eta_fuori_range": 145218,
     "pressione_vendita": 8573,
-    "liquidita_bassa": 789703,
+    "liquidita_bassa": 789723,
     "rugcheck_danger": 1182,
     "gia_scambiato_di_recente": 21860,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 3154,
     "rugcheck_non_verificato": 1029
   },
-  "balance": -407.5693327654485,
+  "balance": -408.3779485759785,
   "reset_id": "2026-10-25-saldo-5"
 }
