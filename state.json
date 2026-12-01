@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
-    "symbol": "Larpinu",
-    "opened": "2026-12-01 00:11:41",
-    "opened_ts": 1796083901.5318732,
-    "signal_price": 9.786e-05,
-    "entry_eff": 9.965756578393977e-05,
-    "units": 39836.413510310544,
-    "size": 4.0,
-    "liq_entry": 21694.97,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ",
     "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
@@ -34,20 +22,20 @@
     "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
     "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump"
   ],
-  "scans": 33272,
+  "scans": 33273,
   "skipped": {
     "variazione_h1_fuori_range": 52482,
-    "volume_basso": 267582,
+    "volume_basso": 267591,
     "momentum_m5": 87343,
-    "eta_fuori_range": 144056,
+    "eta_fuori_range": 144061,
     "pressione_vendita": 8502,
-    "liquidita_bassa": 783281,
+    "liquidita_bassa": 783303,
     "rugcheck_danger": 1182,
-    "gia_scambiato_di_recente": 21651,
+    "gia_scambiato_di_recente": 21653,
     "variazioni_mancanti": 652,
     "eta_sconosciuta": 3154,
     "rugcheck_non_verificato": 1029
   },
-  "balance": -407.72589530850706,
+  "balance": -407.87223396475565,
   "reset_id": "2026-10-25-saldo-5"
 }
