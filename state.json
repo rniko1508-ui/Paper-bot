@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
-    "symbol": "GROKIA",
-    "opened": "2026-12-02 16:49:29",
-    "opened_ts": 1796230169.5336432,
-    "signal_price": 8.941e-05,
-    "entry_eff": 9.105276278897126e-05,
-    "units": 43601.09323866519,
-    "size": 4.0,
-    "liq_entry": 21426.61,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
     "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
@@ -34,20 +22,20 @@
     "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
     "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump"
   ],
-  "scans": 35091,
+  "scans": 35092,
   "skipped": {
-    "variazione_h1_fuori_range": 54963,
-    "volume_basso": 283976,
-    "momentum_m5": 91262,
-    "eta_fuori_range": 149250,
+    "variazione_h1_fuori_range": 54965,
+    "volume_basso": 283985,
+    "momentum_m5": 91265,
+    "eta_fuori_range": 149251,
     "pressione_vendita": 9120,
-    "liquidita_bassa": 821251,
+    "liquidita_bassa": 821269,
     "rugcheck_danger": 1221,
     "gia_scambiato_di_recente": 22745,
     "variazioni_mancanti": 661,
     "eta_sconosciuta": 3263,
     "rugcheck_non_verificato": 1029
   },
-  "balance": -426.9707616597915,
+  "balance": -427.5433086475564,
   "reset_id": "2026-10-25-saldo-5"
 }
