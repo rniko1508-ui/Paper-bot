@@ -10,7 +10,8 @@
     "size": 4.0,
     "liq_entry": 36143.29,
     "misses": 0,
-    "tg_msg": null
+    "tg_msg": null,
+    "armed": true
   },
   "recent": [
     "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh",
