@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
-    "symbol": "S-CLAUDIA",
-    "opened": "2026-12-03 02:42:07",
-    "opened_ts": 1796265727.0471885,
-    "signal_price": 0.0009913,
-    "entry_eff": 0.0010092518468594797,
-    "units": 3933.6068716183895,
-    "size": 4.0,
-    "liq_entry": 73127.06,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
     "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
@@ -34,20 +22,20 @@
     "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
     "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump"
   ],
-  "scans": 35555,
+  "scans": 35556,
   "skipped": {
-    "variazione_h1_fuori_range": 55750,
-    "volume_basso": 287877,
-    "momentum_m5": 92356,
-    "eta_fuori_range": 150559,
-    "pressione_vendita": 9358,
-    "liquidita_bassa": 834322,
+    "variazione_h1_fuori_range": 55751,
+    "volume_basso": 287883,
+    "momentum_m5": 92357,
+    "eta_fuori_range": 150560,
+    "pressione_vendita": 9359,
+    "liquidita_bassa": 834352,
     "rugcheck_danger": 1272,
-    "gia_scambiato_di_recente": 22896,
+    "gia_scambiato_di_recente": 22897,
     "variazioni_mancanti": 664,
     "eta_sconosciuta": 3366,
     "rugcheck_non_verificato": 1029
   },
-  "balance": -436.8330967473453,
+  "balance": -436.27455704216965,
   "reset_id": "2026-10-25-saldo-5"
 }
