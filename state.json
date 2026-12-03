@@ -1,7 +1,18 @@
 {
-  "position": null,
+  "position": {
+    "mint": "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
+    "symbol": "KAZUNON",
+    "opened": "2026-12-03 08:14:33",
+    "opened_ts": 1796285673.94078,
+    "signal_price": 0.0001374,
+    "entry_eff": 0.0001399165696891168,
+    "units": 28374.051828321804,
+    "size": 4.0,
+    "liq_entry": 25344.89,
+    "misses": 0,
+    "tg_msg": null
+  },
   "recent": [
-    "4hEsU2vkR8hEaosNRDScqCunMfXyGNNpxJoMdEGEpump",
     "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
     "AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump",
     "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
@@ -20,20 +31,21 @@
     "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
     "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
     "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
-    "HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump"
+    "HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump",
+    "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump"
   ],
-  "scans": 35797,
+  "scans": 35809,
   "skipped": {
-    "variazione_h1_fuori_range": 56030,
-    "volume_basso": 288805,
-    "momentum_m5": 92851,
-    "eta_fuori_range": 151070,
+    "variazione_h1_fuori_range": 56040,
+    "volume_basso": 288829,
+    "momentum_m5": 92861,
+    "eta_fuori_range": 151087,
     "pressione_vendita": 9506,
-    "liquidita_bassa": 839726,
+    "liquidita_bassa": 840023,
     "rugcheck_danger": 1288,
     "gia_scambiato_di_recente": 23067,
     "variazioni_mancanti": 666,
-    "eta_sconosciuta": 3366,
+    "eta_sconosciuta": 3367,
     "rugcheck_non_verificato": 1030
   },
   "balance": -436.3484500771092,
