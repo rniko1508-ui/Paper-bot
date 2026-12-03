@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6",
-    "symbol": "BTC",
-    "opened": "2026-12-03 21:09:09",
-    "opened_ts": 1796332149.386579,
-    "signal_price": 0.002403,
-    "entry_eff": 0.0024474248087130966,
-    "units": 1622.1131639535447,
-    "size": 4.0,
-    "liq_entry": 16419.42,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
     "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump",
@@ -34,20 +22,20 @@
     "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump",
     "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6"
   ],
-  "scans": 36316,
+  "scans": 36317,
   "skipped": {
-    "variazione_h1_fuori_range": 56694,
-    "volume_basso": 290748,
-    "momentum_m5": 94121,
-    "eta_fuori_range": 152017,
+    "variazione_h1_fuori_range": 56697,
+    "volume_basso": 290757,
+    "momentum_m5": 94123,
+    "eta_fuori_range": 152018,
     "pressione_vendita": 9659,
-    "liquidita_bassa": 852528,
+    "liquidita_bassa": 852552,
     "rugcheck_danger": 1305,
-    "gia_scambiato_di_recente": 23435,
+    "gia_scambiato_di_recente": 23438,
     "variazioni_mancanti": 669,
     "eta_sconosciuta": 3501,
     "rugcheck_non_verificato": 1043
   },
-  "balance": -438.4060740508311,
+  "balance": -439.5282218396595,
   "reset_id": "2026-10-25-saldo-5"
 }
