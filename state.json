@@ -1,7 +1,18 @@
 {
-  "position": null,
+  "position": {
+    "mint": "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump",
+    "symbol": "PQS",
+    "opened": "2026-12-03 21:28:38",
+    "opened_ts": 1796333318.818533,
+    "signal_price": 0.0002122,
+    "entry_eff": 0.00021607230866199913,
+    "units": 18373.47888113813,
+    "size": 4.0,
+    "liq_entry": 32207.23,
+    "misses": 0,
+    "tg_msg": null
+  },
   "recent": [
-    "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
     "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump",
     "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
     "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
@@ -20,18 +31,19 @@
     "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump",
     "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
     "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump",
-    "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6"
+    "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6",
+    "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump"
   ],
-  "scans": 36317,
+  "scans": 36335,
   "skipped": {
-    "variazione_h1_fuori_range": 56697,
-    "volume_basso": 290757,
-    "momentum_m5": 94123,
-    "eta_fuori_range": 152018,
+    "variazione_h1_fuori_range": 56735,
+    "volume_basso": 290926,
+    "momentum_m5": 94177,
+    "eta_fuori_range": 152028,
     "pressione_vendita": 9659,
-    "liquidita_bassa": 852552,
+    "liquidita_bassa": 852997,
     "rugcheck_danger": 1305,
-    "gia_scambiato_di_recente": 23438,
+    "gia_scambiato_di_recente": 23476,
     "variazioni_mancanti": 669,
     "eta_sconosciuta": 3501,
     "rugcheck_non_verificato": 1043
