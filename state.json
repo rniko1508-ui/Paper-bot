@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
-    "symbol": "FALQ",
-    "opened": "2026-12-03 23:24:57",
-    "opened_ts": 1796340297.9479268,
-    "signal_price": 5.654e-05,
-    "entry_eff": 5.7586733991271165e-05,
-    "units": 68939.48874756054,
-    "size": 4.0,
-    "liq_entry": 15589.72,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
     "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
@@ -34,20 +22,20 @@
     "AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump",
     "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump"
   ],
-  "scans": 36424,
+  "scans": 36425,
   "skipped": {
-    "variazione_h1_fuori_range": 56825,
-    "volume_basso": 291785,
-    "momentum_m5": 94330,
-    "eta_fuori_range": 152058,
-    "pressione_vendita": 9687,
-    "liquidita_bassa": 855601,
+    "variazione_h1_fuori_range": 56826,
+    "volume_basso": 291793,
+    "momentum_m5": 94331,
+    "eta_fuori_range": 152061,
+    "pressione_vendita": 9688,
+    "liquidita_bassa": 855630,
     "rugcheck_danger": 1305,
-    "gia_scambiato_di_recente": 23561,
+    "gia_scambiato_di_recente": 23563,
     "variazioni_mancanti": 670,
     "eta_sconosciuta": 3501,
     "rugcheck_non_verificato": 1043
   },
-  "balance": -439.3362356227161,
+  "balance": -438.8580958911003,
   "reset_id": "2026-10-25-saldo-5"
 }
