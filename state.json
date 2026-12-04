@@ -22,16 +22,16 @@
     "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
     "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump"
   ],
-  "scans": 36637,
+  "scans": 36667,
   "skipped": {
-    "variazione_h1_fuori_range": 57203,
-    "volume_basso": 293580,
-    "momentum_m5": 94986,
+    "variazione_h1_fuori_range": 57231,
+    "volume_basso": 293824,
+    "momentum_m5": 95047,
     "eta_fuori_range": 152253,
-    "pressione_vendita": 9770,
-    "liquidita_bassa": 861084,
+    "pressione_vendita": 9777,
+    "liquidita_bassa": 861957,
     "rugcheck_danger": 1314,
-    "gia_scambiato_di_recente": 23661,
+    "gia_scambiato_di_recente": 23677,
     "variazioni_mancanti": 670,
     "eta_sconosciuta": 3507,
     "rugcheck_non_verificato": 1043
