@@ -1,17 +1,5 @@
 {
-  "position": {
-    "mint": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
-    "symbol": "KROG",
-    "opened": "2026-12-04 01:07:57",
-    "opened_ts": 1796346477.49764,
-    "signal_price": 5.584e-05,
-    "entry_eff": 5.6873733556851116e-05,
-    "units": 69803.75213158072,
-    "size": 4.0,
-    "liq_entry": 15612.18,
-    "misses": 0,
-    "tg_msg": null
-  },
+  "position": null,
   "recent": [
     "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump",
     "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump",
@@ -34,20 +22,20 @@
     "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
     "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump"
   ],
-  "scans": 36502,
+  "scans": 36503,
   "skipped": {
     "variazione_h1_fuori_range": 56976,
-    "volume_basso": 292416,
-    "momentum_m5": 94569,
+    "volume_basso": 292425,
+    "momentum_m5": 94574,
     "eta_fuori_range": 152136,
     "pressione_vendita": 9709,
-    "liquidita_bassa": 857672,
-    "rugcheck_danger": 1311,
+    "liquidita_bassa": 857695,
+    "rugcheck_danger": 1312,
     "gia_scambiato_di_recente": 23597,
     "variazioni_mancanti": 670,
     "eta_sconosciuta": 3501,
     "rugcheck_non_verificato": 1043
   },
-  "balance": -441.6322518610073,
+  "balance": -442.2459537698811,
   "reset_id": "2026-10-25-saldo-5"
 }
