@@ -1,7 +1,18 @@
 {
-  "position": null,
+  "position": {
+    "mint": "Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump",
+    "symbol": "Tesla Throne",
+    "opened": "2026-12-04 20:26:53",
+    "opened_ts": 1796416013.862789,
+    "signal_price": 0.0001112,
+    "entry_eff": 0.00011324391410996719,
+    "units": 35057.071553928035,
+    "size": 4.0,
+    "liq_entry": 21023.72,
+    "misses": 0,
+    "tg_msg": null
+  },
   "recent": [
-    "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
     "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
     "A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump",
     "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
@@ -20,18 +31,19 @@
     "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump",
     "E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump",
     "9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump",
-    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH"
+    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+    "Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump"
   ],
-  "scans": 37153,
+  "scans": 37154,
   "skipped": {
-    "variazione_h1_fuori_range": 57627,
-    "volume_basso": 297367,
-    "momentum_m5": 95741,
+    "variazione_h1_fuori_range": 57629,
+    "volume_basso": 297376,
+    "momentum_m5": 95743,
     "eta_fuori_range": 153034,
     "pressione_vendita": 9829,
-    "liquidita_bassa": 875672,
+    "liquidita_bassa": 875705,
     "rugcheck_danger": 1354,
-    "gia_scambiato_di_recente": 23849,
+    "gia_scambiato_di_recente": 23851,
     "variazioni_mancanti": 679,
     "eta_sconosciuta": 3507,
     "rugcheck_non_verificato": 1043
