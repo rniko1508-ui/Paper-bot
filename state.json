@@ -1,7 +1,18 @@
 {
-  "position": null,
+  "position": {
+    "mint": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump",
+    "symbol": "BTCTO",
+    "opened": "2026-12-05 14:41:28",
+    "opened_ts": 1796481688.0757482,
+    "signal_price": 6.695e-05,
+    "entry_eff": 6.818894954521782e-05,
+    "units": 58220.57718263268,
+    "size": 4.0,
+    "liq_entry": 15822.96,
+    "misses": 0,
+    "tg_msg": null
+  },
   "recent": [
-    "E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump",
     "9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump",
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
     "Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump",
@@ -20,20 +31,21 @@
     "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
     "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
     "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump",
-    "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump"
+    "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
+    "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump"
   ],
-  "scans": 37950,
+  "scans": 37963,
   "skipped": {
-    "variazione_h1_fuori_range": 58202,
-    "volume_basso": 300966,
-    "momentum_m5": 96733,
-    "eta_fuori_range": 153338,
-    "pressione_vendita": 9908,
-    "liquidita_bassa": 904008,
+    "variazione_h1_fuori_range": 58217,
+    "volume_basso": 301017,
+    "momentum_m5": 96740,
+    "eta_fuori_range": 153339,
+    "pressione_vendita": 9911,
+    "liquidita_bassa": 904385,
     "rugcheck_danger": 1372,
     "gia_scambiato_di_recente": 24163,
     "variazioni_mancanti": 680,
-    "eta_sconosciuta": 3638,
+    "eta_sconosciuta": 3651,
     "rugcheck_non_verificato": 1043
   },
   "balance": -428.67539358593757,
